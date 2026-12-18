@@ -48,7 +48,7 @@ git clone https://github.com/YashMore641/Basic_Todo_App.git
 **2. Navigate to the project directory**
 
 ```bash
-cd todo-app
+cd todo
 ```
 
 **3. Install dependencies**
