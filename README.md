@@ -1,70 +1,109 @@
-# Getting Started with Create React App
+# React Todo Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and user-friendly Todo Application built using **React.js**. This application allows users to add tasks, view their tasks along with creation date and time, and delete tasks when completed or no longer needed.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Add Tasks:** Add new tasks to your Todo list.
+- **View Tasks:** Display all added tasks.
+- **Date and Time:** Automatically records the date and time when a task is created.
+- **Delete Tasks:** Remove tasks from the Todo list.
+- **Dynamic UI:** Updates the task list instantly using React State.
+- **Simple Design:** Clean interface with basic rectangular elements and blue buttons.
 
-### `npm start`
+## Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- React Hooks (`useState`)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Project Structure
 
-### `npm test`
+```text
+todo-app/
+│
+├── public/
+│   └── index.html
+│
+├── src/
+│   ├── App.js
+│   ├── App.css
+│   ├── Todo.jsx
+│   └── index.js
+│
+├── package.json
+└── README.md
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Installation and Setup
 
-### `npm run build`
+**1. Clone the repository**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+git clone https://github.com/YashMore641/Basic_Todo_App.git
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+**2. Navigate to the project directory**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+cd todo-app
+```
 
-### `npm run eject`
+**3. Install dependencies**
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+**4. Start the development server**
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Open your browser and visit:
 
-## Learn More
+```text
+http://localhost:3000
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## How It Works
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+1. Enter a task in the input field.
+2. Click the **Add Todo** button.
+3. The task is added to the list.
+4. The application automatically records its creation date and time.
+5. Click the **Delete** button to remove a task.
 
-### Code Splitting
+## React Concepts Practiced
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- Functional Components
+- `useState` Hook
+- Event Handling
+- Form Submission
+- Array Methods (`map()` and `filter()`)
+- Conditional Rendering
+- State Management
+- JavaScript Date and Time Handling
 
-### Analyzing the Bundle Size
+## Future Improvements
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- Mark tasks as completed.
+- Edit existing tasks.
+- Add manually selected due dates and times.
+- Store tasks using Local Storage.
+- Add task search and filtering functionality.
 
-### Making a Progressive Web App
+## Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+**Yash Darshan More**
 
-### Advanced Configuration
+B.E. Information Technology Student
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+GitHub: [YashMore641](https://github.com/YashMore641)
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+If you find this project useful, feel free to ⭐ the repository!
